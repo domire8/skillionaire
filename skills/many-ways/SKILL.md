@@ -16,4 +16,4 @@ Open the option space before we commit to an approach. Stop once the options are
    - **Not now**: do nothing, or defer, and say what that costs.
 3. For each approach, give one line on what it is, what it gets us, what it costs, and what would make it fail.
 4. Recommend one. Say why, and name the assumption the recommendation rests on.
-5. End by asking me to pick, then suggest `/grill-me` on the chosen approach.
+5. End by asking me to pick, then suggest grilling the chosen approach.
